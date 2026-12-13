@@ -1,0 +1,51 @@
+.ap{overflow-wrap:anywhere}
+.ap p{margin:9px 0 15px;color:#42576b;max-width:78ch}
+.ap h3{line-height:1.3;margin-top:7px}
+.ap .controls{margin-block:8px}
+.ap-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(330px,1fr);gap:16px;align-items:start}
+.ap-import{position:relative;display:inline-flex;align-items:center;justify-content:center;background:#fff;border:1px solid #b6c8d6;border-radius:6px;padding:8px 13px;font-size:13px;font-weight:600;color:#1a374f;cursor:pointer;overflow:hidden}
+.ap-import:hover{background:#e5f3f2}
+.ap-import:focus-within{outline:3px solid #2184ed}
+.ap-import input{cursor:pointer;opacity:0;position:absolute;inset:0;width:100%;height:100%}
+.ap-step{display:flex;gap:15px;border-top:1px solid var(--line);margin-top:17px;padding-top:17px}
+.ap-step b{flex:none;background:#e3f3ef;width:29px;height:29px;display:grid;place-items:center;border-radius:50%;color:#08605b}
+.ap-step p{margin:4px 0 6px}
+.ap-flow{display:flex;align-items:center;text-align:center;font-size:12px;gap:3px;margin-bottom:4px}
+.ap-flow span{padding:11px 2px;flex:1;background:#e2edf8;font-weight:600;color:#294d73}
+.ap-flow div{font-weight:600;padding-inline:5px}
+.ap-flow span:nth-child(3){background:#ccefe7;color:#15584b;flex:2.5}
+.ap-flow span:nth-child(4){background:#e6e2f9;color:#524477}
+.ap-mini{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:18px 15px;background:#f4f8fa;border-radius:5px;margin-bottom:5px}
+.ap-mini div{position:relative;text-align:center;background:#d9e9f6;color:#255483;border-radius:3px;padding:7px}
+.ap-mini div:after{content:'';position:absolute;left:100%;width:12px;height:2px;background:#517695;top:50%}
+.ap-mini strong{grid-area:1/3/3/4;background:#174d5d;color:#d8fff1;padding:17px 15px;border-radius:4px;text-align:center}
+.ap hr{border:0;border-top:1px solid var(--line);margin:23px 0 18px}
+.ap-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-block:20px}
+.ap label{font-weight:600;font-size:13px;min-width:0}
+.ap [data-conf]{display:block;width:100%;margin-top:4px;font:14px/1.5 Consolas,monospace}
+.ap textarea{resize:vertical;border:1px solid #b6c8d6;padding:10px;border-radius:5px}
+.ap pre{padding:17px;background:#10273b;color:#def8f6;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Consolas,monospace}
+.ap #appReport{margin:0}
+.ap-pick{padding:6px 17px}
+.ap-pick input{width:80px}
+.ap-pick select{max-width:100%}
+.ap-lane{display:grid;grid-template-columns:minmax(58px,15%) 1fr minmax(53px,10%);gap:12px;align-items:center}
+.ap-lane .link{justify-content:start;white-space:normal;overflow-wrap:anywhere;text-align:left}
+.ap-track{position:relative;height:39px;background:repeating-linear-gradient(90deg,#d7e0ec 0 1px,transparent 1px 10%),#f4f7fa;overflow:hidden;border-bottom:1px solid white}
+.ap-ref{position:absolute;top:0;bottom:0;background:#bfeae47d;border-right:2px dashed #25766f}
+.ap-bar{position:absolute;top:8px;padding:0;border:0;background:#08766c;color:white;height:22px;min-width:3px;border-radius:3px;overflow:hidden;font:12px Consolas,monospace}
+.ap-bar:hover{background:#13476a}
+.ap-bar.late{background:#b83e2a}
+.ap-bar.active,.ap-bar:focus-visible{outline:2px solid #193a57;outline-offset:1px;z-index:2}
+.ap-stack{position:relative;display:flex;height:18px;background:#ecf0f4;margin:20px 1px 8px}
+.ap-stack b{position:absolute;top:-5px;bottom:-5px;border-left:2px solid #122439}
+.ap-lead{background:#fff2dc;color:#744517}
+@media(max-width:1120px){.ap-intro{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:540px){.ap-flow{font-size:11px}.ap-flow div{padding:0}.ap-pick{padding:9px}.ap-mini{padding:9px}.ap-fields{gap:9px}.ap-mini strong{padding:12px 8px}}
+@media(forced-colors:active){.ap-bar,.ap-stack span{border:1px solid ButtonText}}
+.ap-bar{min-height:0;container-type:inline-size}
+.ap-bar.late{box-shadow:inset 4px 0 #672618,inset 6px 0 #fff}
+.ap-axis{display:flex;justify-content:space-between;gap:8px;margin:5px 11% 4px 16%;font-size:12px;color:#4b6277}
+.ap-axis span:nth-child(2){text-align:center}
+@container (max-width:52px){.ap-bar span{display:none}}
+@media(max-width:650px){.ap-axis{margin-inline:70px}.ap-axis span:nth-child(2){display:none}}
