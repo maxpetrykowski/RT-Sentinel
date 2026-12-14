@@ -1,6 +1,6 @@
 # Provenance and limits
 
-**Draft only.** This is a curated local source snapshot. Distribution rights, copyright ownership, license selection, target wording, AI eligibility and any applicable disclosure permissions are unresolved. No publication, affiliation, public license or endorsement is asserted. A later approved source release would need an explicit grant and a separate verification of these statements.
+RT Sentinel is an AI-assisted project prepared by Maximilian Petrykowski for the QNX Global Hackathon 2026. MIT has been selected for original project material that the entrant has the right to distribute. Third-party software remains subject to its own licensing terms. No QNX affiliation or endorsement is implied.
 
 ## Contributions
 

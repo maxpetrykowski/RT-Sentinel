@@ -2,7 +2,7 @@
 
 **Find the job that was already late before it reached its service.** A Windows investigation tool for application deadlines in software targeting QNX 8.0. Start with a fully synthetic incident. Follow application-owned evidence into a budget calculation and review a corrected revision.
 
-This is an AI-assisted, local source draft for technical and rights review. No public grant, endorsement, eligibility, hardware timing guarantee or safety qualification is implied. See [provenance](docs/PROVENANCE.md). Keep all real evidence private and use only entitled tools and targets.
+RT Sentinel is an AI-assisted developer tool created for the QNX Global Hackathon 2026. See [provenance](docs/PROVENANCE.md) and the MIT license file for licensing and attribution. No QNX endorsement, hardware timing guarantee or safety qualification is implied. Use only entitled tools and targets.
 
 ## Build and open the synthetic investigation
 
